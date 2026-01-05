@@ -1,0 +1,10 @@
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\bin\Debug\UngDungTracNghiem.exe.config
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\bin\Debug\UngDungTracNghiem.exe
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\bin\Debug\UngDungTracNghiem.pdb
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.csprojAssemblyReference.cache
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.Properties.Resources.resources
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.csproj.GenerateResource.cache
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.csproj.CoreCompileInputs.cache
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.exe
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.pdb
+D:\Workspace\My_Solution\UngDungTracNghiem\UngDungTracNghiem\obj\Debug\UngDungTracNghiem.Form1.resources
